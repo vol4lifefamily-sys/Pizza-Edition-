@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pizza Edition</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff3e0;
+  text-align: center;
+}
+header {
+  background: #d84315;
+  color: white;
+  padding: 20px;
+}
+.menu {
+  padding: 20px;
+}
+.pizza {
+  background: white;
+  margin: 15px auto;
+  padding: 15px;
+  width: 300px;
+  border-radius: 10px;
+}
+footer {
+  background: #d84315;
+  color: white;
+  padding: 10px;
+}
+button {
+  background: #ff6f00;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🍕 Pizza Edition</h1>
+  <p>Fresh • Hot • Delicious</p>
+</header>
+
+<div class="menu">
+  <h2>Our Menu</h2>
+
+  <div class="pizza">
+    <h3>Margherita</h3>
+    <p>$8.99</p>
+    <button>Order Now</button>
+  </div>
+
+  <div class="pizza">
+    <h3>Pepperoni</h3>
+    <p>$10.99</p>
+    <button>Order Now</button>
+  </div>
+
+  <div class="pizza">
+    <h3>Veggie</h3>
+    <p>$9.99</p>
+    <button>Order Now</button>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Pizza Edition</p>
+</footer>
+
+</body>
+</html>
